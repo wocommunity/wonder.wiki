@@ -1,5 +1,17 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs. 
 
+## wonder-5.5.1
+
+* you can use ERXKey objects to set the prefetching key paths for an ERXFetchSpecification [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/297c5b088ededcd6686983d76caf86ee4350f41d)
+* SQL comments will be ignored when executing raw SQL text via ERXJDBCUtilities (e.g. when executing an SQL file via ERXJDBCUtilities.executeUpdateScriptFromResourceNamed()) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/6542f28ea34dee3396e69fc963fefe69c8f6a00b)
+* ERXFlickrBatchNavigation did display a wrong value for displayNameCount when using an ERXBatchingDisplayGroup [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e51ea9295e0b767cf7609af89f5e1727d6665a64)
+* ERXSimpleTemplateParser uses the same procedure as NSDictionary to resolve key paths. This fixes a bug that prevented usage of keys containing dots within property files that pointed to another property [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f83b55f78e6923040a4bd8d47037f6e31ca2b71e)
+* ERAttachment had problems with database attachments having special characters in their filename [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/b5852c3983d278eac1aca6818b8c6d61e8369edb)
+* MooTools framework got a new Lightbox/Slimbox component called MTMediaBox. Look at the MooToolsExample project for an example usage. [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f89b421511cb65f8778cff6366d150ede0eb92c2)
+* MooTools framework got an AjaxInPlace component called MTAjaxInPlace. Look at the MooToolsExample project for an example usage. [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e1c6e22995c8dbb3010183d81e88208c3a37f454)
+* several small bugfixes / code cleanup / javadoc changes
+* we got some Japanese javadocs! If your system/browser language is set to prefer Japanese the javadoc pages will switch automatically from English to Japanese texts where available
+
 ## wonder-5.5.0
 
 * A new ajax framework MooTools has been introduced that is based on the [MooTools](http://mootools.net) javascript library instead of [prototype](http://prototypejs.org) and [scriptaculous](http://script.aculo.us/). This new and the existing Ajax frameworks are mutually exclusive though so you have to choose one for your project. [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c60b9fb915346983d1cdc541b9a9df0710726fef)
