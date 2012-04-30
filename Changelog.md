@@ -1,5 +1,29 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs. 
 
+## wonder-5.6.0
+
+* [ERMD2WEditToOneTypeAhead](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/modern/directtoweb/components/relationships/ERMD2WEditToOneTypeAhead.html) adds support to hide _new_ and _inspect_ buttons via rules [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f1674730c288ccba46b95ba6fca92ef2d0fa64c2)
+* add fallback to valueForKeyPath for [ERXToManyQualifier](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/eof/qualifiers/ERXToManyQualifier.html) if valueForKey didn't return a result. This fixes unexpected results when using that qualifier in memory [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c6faf31eb6229d5e5747ff69d260a5a78a3106df)
+* when using a single integer primary key for tables in FrontBase a default clause will be set for that column matching behavior of the PostgreSQL plugin [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ecf43067989b268ce60868192eb99bebd79b2842)
+* [ERXRedirect](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/appserver/ERXRedirect.html) now has a flag if you want the sessionID to be included in the URL for direct actions [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/4e2898aa2e907bd45183c63127b95cc3d51aa75d)
+* [ERXDirectAction](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/appserver/ERXDirectAction.html) will now return a 403 response for direct actions requiring password authentication that were denied. If you have overridden some of the methods check their return type as now all direct actions return WOActionResults instead of WOComponent [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/dfce79ac6fba4354e4fdea4fdbc8495c1ee814ec) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/33416cec2ff32cce447484e3b623619398638881)
+* you can now set the property `er.extensions.ERXJavaScript.hideInComment=false` to globally prevent the insertion of a comment tag within script tags in [ERXJavaScript](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/components/javascript/ERXJavaScript.html) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/780153af3a119913dfbe7c170a1219b5062572c3)
+* the ERAttributeExtension framework needs to come before the JavaEOAccess framework on the classpath to be functional, if the order is wrong an error message is written to the log now [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/52407b9ed6f85596a1e316ec465a25342d43f229)
+* added a class to check files or streams for viruses [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e51eb58d0300188a5b05b9c68e440f76bbb1494d)
+* added ERPDFExamples project to demonstrate the usage of ERPDFGeneration
+
+and many minor code/documentation fixes
+
+## wonder-5.5.2
+
+* added support for qualifiers with one join to [ERMemoryAdaptor](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/memoryadaptor/ERMemoryAdaptor.html) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/4b272a9331133054cc87cafa7633c01e7f682354)
+* fix [AjaxDefaultSubmitButton](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/ajax/AjaxDefaultSubmitButton.html) as in IE < 9 the action of the enclosing form was called instead of its own action [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/dd58e667cbc389bb014a917abfe0537366a09027)
+* [AjaxFlickrBatchNavigation](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/ajax/AjaxFlickrBatchNavigation.html) has been changed to match parent class [ERXFlickrBatchNavigation](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/batching/ERXFlickrBatchNavigation.html) in its behavior and supported bindings. _Be aware that if there are no batches now no navigation will be rendered anymore!_ [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ea506366819e0139e857c1f77cae08d46fb2ee1e)
+* added utility methods to [ERXStringUtilities](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/foundation/ERXStringUtilities.html) to parse a string to Integer or Long returning _null_ instead of an exception if it failed [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/96300ad88281a081aa542b7f9268d352e9f695a5)
+* some minor fixes to Javascript support of AjaxFlexibleUpload [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/280d46c8811efc93482068749ff24df2696916c9)
+
+and many minor code/documentation fixes
+
 ## wonder-5.5.1
 
 * you can use ERXKey objects to set the prefetching key paths for an ERXFetchSpecification [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/297c5b088ededcd6686983d76caf86ee4350f41d)
