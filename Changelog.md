@@ -1,4 +1,4 @@
-This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs. 
+This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below. 
 
 ## wonder-5.6.0
 
@@ -11,8 +11,9 @@ This changelog highlights some of the major changes. For the full list of update
 * the ERAttributeExtension framework needs to come before the JavaEOAccess framework on the classpath to be functional, if the order is wrong an error message is written to the log now [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/52407b9ed6f85596a1e316ec465a25342d43f229)
 * added a class to check files or streams for viruses [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e51eb58d0300188a5b05b9c68e440f76bbb1494d)
 * added ERPDFExamples project to demonstrate the usage of ERPDFGeneration
+* and many minor code/documentation fixes
 
-and many minor code/documentation fixes
+**&#187; [see all changes since 5.5.2](https://github.com/projectwonder/wonder/compare/wonder-5.5.2...wonder-5.6.0)**
 
 ## wonder-5.5.2
 
@@ -21,8 +22,9 @@ and many minor code/documentation fixes
 * [AjaxFlickrBatchNavigation](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/ajax/AjaxFlickrBatchNavigation.html) has been changed to match parent class [ERXFlickrBatchNavigation](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/batching/ERXFlickrBatchNavigation.html) in its behavior and supported bindings. _Be aware that if there are no batches now no navigation will be rendered anymore!_ [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ea506366819e0139e857c1f77cae08d46fb2ee1e)
 * added utility methods to [ERXStringUtilities](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/foundation/ERXStringUtilities.html) to parse a string to Integer or Long returning _null_ instead of an exception if it failed [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/96300ad88281a081aa542b7f9268d352e9f695a5)
 * some minor fixes to Javascript support of AjaxFlexibleUpload [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/280d46c8811efc93482068749ff24df2696916c9)
+* and many minor code/documentation fixes
 
-and many minor code/documentation fixes
+**&#187; [see all changes since 5.5.1](https://github.com/projectwonder/wonder/compare/wonder-5.5.1...wonder-5.5.2)**
 
 ## wonder-5.5.1
 
@@ -36,14 +38,17 @@ and many minor code/documentation fixes
 * several small bugfixes / code cleanup / javadoc changes
 * we got some Japanese javadocs! If your system/browser language is set to prefer Japanese the javadoc pages will switch automatically from English to Japanese texts where available
 
+**&#187; [see all changes since 5.5.0](https://github.com/projectwonder/wonder/compare/wonder-5.5.0...wonder-5.5.1)**
+
 ## wonder-5.5.0
 
 * A new ajax framework MooTools has been introduced that is based on the [MooTools](http://mootools.net) javascript library instead of [prototype](http://prototypejs.org) and [scriptaculous](http://script.aculo.us/). This new and the existing Ajax frameworks are mutually exclusive though so you have to choose one for your project. [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c60b9fb915346983d1cdc541b9a9df0710726fef)
 * Speaking of ajax frameworks: prototype has been updated to v1.7 and scriptaculous to v1.9.0 [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f406e0ec708cfe3df0712d53635238d013a185e2)
 * AjaxDatePicker now supports localization of day and month names if you have appropriate translations in your Localizable.strings file. It has already a set of default day and month names so it is not needed anymore to pass those bindings to this component. [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c8b999cbc96f7800db27541bfa0775a09bec5776)
 * the MySQLPlugin adds support for the BINARY keyword in fetches. This feature is disabled by default but you can enable it by setting the property `com.webobjects.jdbcadaptor.MySQLExpression.enable=true` [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9995ba2f2c8d1f485dd4a6b5ecb6de3325214370)
+* and many minor code/documentation fixes
 
-and many minor code/documentation fixes
+**&#187; [see all changes since 5.4.4](https://github.com/projectwonder/wonder/compare/wonder-5.4.4...wonder-5.5.0)**
 
 ## wonder-5.4.4
 
@@ -51,8 +56,9 @@ and many minor code/documentation fixes
 if you already have an ERXKey for the base attribute you can do even shorter: `ERXKey frenchCountryNameKey = Country.NAME.loc(Locale.FRENCH);` [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/0ca8ca43b36a2775bf8dcb63dfd2c3345fc203c2)
 * Starting a WO application within Eclipse on a fixed port will now shutdown an already running instance on the very same port if you had forgot to stop it manually. [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/2c6a64fa116f2669d62ea506a6cafe560f184611)
 * ERXBrowserFactory has better fallback for uncommon user agent string to ERXBrowser.UNKNOWN_VERSION [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e1b89553b61aa975b11d89a99c245f8d516564e1)
+* and many minor code/documentation fixes
 
-and many minor code/documentation fixes
+**&#187; [see all changes since 5.4.3](https://github.com/projectwonder/wonder/compare/wonder-5.4.3...wonder-5.4.4)**
 
 ## wonder-5.4.3
 
