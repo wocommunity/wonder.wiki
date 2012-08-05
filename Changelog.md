@@ -1,5 +1,45 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below. 
 
+## wonder-5.7.0
+
+* you can set a [ValidationDelegate](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/directtoweb/pages/ERD2WPage.ValidationDelegate.html) on a [ERD2WPage](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/directtoweb/pages/ERD2WPage.html) to customize the validation logic [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/3ecb423dd6b575451f85b5f0ced77d655411d84f)
+* new ERXKey.notInObjects() and ERXQ.notInObjects() respectively as inverse to inObjects() [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/53c3071935166e7b47faac3420994107a9f4bcd0)
+* new ERPersistentSessionStorage framework for storing sessions in a database. See recordings of [WOWODC2012](http://www.wocommunity.org/wowodc12/) or the [teaser on youtube](http://www.youtube.com/watch?v=wDnwUHaQ9rQ) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/60b70d4035cd36c775522b9550b71b70a74dd8da)
+* Iterator of NSMutableSet now supports remove() [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/8dc60b38af3527eaddb168c592e9293db462b2a8)
+* method stringIsParseableInteger moved from ERXExtensions to ERXStringUtilities [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d74b7d9730a541f8e9eaf8762717da618bc1dfe3)
+* more chaining support for sort orderings [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/65a54e2c701de0c7dc6674c5aa68ad131efd6146)
+* utility method to prefix a sort ordering or an array of those with a key: `Person.COMPANY.prefix(Company.NAME.asc())` or `Person.COMPANY.dot(Company.NAME.asc())` [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ffd3d1c829a3650d18fcb2ba0048a2aa9e5b0ffc) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c149d8c3aeccfb5b49bfef552ae5b1c49ad331fc)
+* [ERXNavigationItem](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/appserver/navigation/ERXNavigationItem.html) got a secure binding [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/fef119d0aa786cf48757083af96190b376300345)
+* new [ERXEmailValidator](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/net/ERXEmailValidator.html) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/84db7afb76e9ec92cbb91b4b773a5122ec11f2fb)
+* Japanese support for [CCDatePicker](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/coolcomponents/CCDatePicker.html) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/4b3555a83e1e16f6c7ced68d866ed5c7e215b333)
+* some new HTML5 components: ERXWONumberField [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c7e9f883177388dac71d33cdf0e6893eff8dcba7), ERXWOUrlField [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d49c9ec5495ac9dde85e54ff0f2f662a5ab65098), ERXWOTelField [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9f4551f87930cab99592b4bdbd8f4f253f4a8f32)
+* fix for "Load Average" balancing of Apache adaptor [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/5a309c01fa595d11b2963e39209379f3538563cb)
+* Apache 2.2 adaptor will forward correct request port to the instance [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/45365cbfc8f35810a5a68d7e7e2b3a9549881781)
+* many improvements to JavaMonitor [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ed0a6f5386cd9c489732f399ff164a8e6fdfc73b) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d5d757ec507c255cba292b9cb4cb2bf0e5ce32ca)
+* Rackspace CloudFiles support was added to ERAttachment [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/71f46ad6021e7a18cb5372fa20e43553249900b4) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/671cb3474d73a413d84980e3a239ef45f6077783)
+* new [ERXThreadStorageAppender](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/logging/ERXThreadStorageAppender.html) to collect logging statements that should not go to normal log [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/6aa52e2ca7944da6cc7b210116e4d96d8c4aaeb3)
+* new class ERXMoney [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/a0a11f4f423a959db106b106aa9675bfa4f204d5) and support classes [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/5e7671487692745e03bc1175800ee2f68dffe453) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d4ce4304fc359429d801d79c5a988f6914c54d54)
+* better support of NSData primary keys for REST [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9ebe14b35c180c353668f0a5f33529df31adcbee)
+* updates for many libraries:
+	* commons-beanutils from 1.7.0 to 1.8.3
+	* commons-codec from 1.3 to 1.6 (and moved to ERJars)
+	* commons-lang from 2.5 to 2.6
+	* H2 from 1.3.151 to 1.3.167
+	* selenium-core from 0.8.3 to 1.0.1
+	* slf4j from 1.6.3 to 1.6.5
+* add some jodatime LocalDate support to REST [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/596abf7c7a86affaaafcaa005e4c1d9c7cb9788f)
+* the MySQL plugin now has better support of JOINs, table/column name quoting (use the property `com.webobjects.jdbcadaptor.MySQLExpression.enableIdentifierQuoting=true` for that) and separating SQL commands in log output (use the property `com.webobjects.jdbcadaptor.MySQLExpression.enableLinePerClause=true` to enable that) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/1aff8124f38aef742cade9c78dad82b9292d78ca)
+* classes use `WOApplication.application().sessionIdKey()` instead of hardcoded *wosid* [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/fc667718090d3c446a03fa5127727f4e8cbc19ed)
+* new `ERXResponse(int)` constructor, if you want to return just a status code [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/8038c22a5b7e7ed3d9f16619cc32621c234cff4e)
+* loading CSS resources during Ajax call for initially hidden components should be fixed [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e7b57a9816af65b6b7b422b5abcc50f06ecab099)
+* ERXEnterpriseObjectCache will localinstance any EOs in the qualifier passed in to get cached objects [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/2a5fe02566ae17f97d9b27b22cf9eccae76716dd)
+* new BCrypt hashing system based on Bruce Schneier's Blowfish cipher [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/29ea15c608639ba6f0c7f63ec72105241ce8c468)
+* validation templates using *@@value@@* have been changed to *@@escapedValue@@* to prevent XSS attacks [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/15e0b78f064e83aced3382fc26efb2c426c14ec5)
+* new [Neo4J](http://neo4j.org/) adaptor [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c3df2b2362f5706ab47c85d785158f470e0e523a)
+* and many minor code/documentation fixes
+
+**&#187; [see all changes since 5.6.0](https://github.com/projectwonder/wonder/compare/wonder-5.6.0...wonder-5.7.0)**
+
 ## wonder-5.6.0
 
 * [ERMD2WEditToOneTypeAhead](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/modern/directtoweb/components/relationships/ERMD2WEditToOneTypeAhead.html) adds support to hide _new_ and _inspect_ buttons via rules [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f1674730c288ccba46b95ba6fca92ef2d0fa64c2)
