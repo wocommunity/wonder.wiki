@@ -1,5 +1,22 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below. 
 
+## wonder-5.7.1
+
+* ERXFetchSpecification lets you set a [fetch range](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/eof/ERXFetchSpecification.html#setFetchRange(com.webobjects.foundation.NSRange\)) which is currently supported by the MySQL plugin [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d4cae2f9ef81a65850923c07316da7d58095a7ee)
+* methods to access bindings via WOAssociation object have been moved from AjaxUtils to ERXComponentUtilities [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/366b54359cc0d070c4eec21411e8a1a3984f99b2)
+* new ERXDynamicElement class as base class for dynamic elements [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/84661f558e4cc3bdd0feb462df7ee92b398f8575)
+* added support of multi level folders in the key of
+ERS3Attachment [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/197eea9a53274a1ac57cbe9c314a1d0a46552f43)
+* fixing a 1:N relationship bug in ERRest [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/a4c3bd7f35814407b6ee039d6e6c12d5aeb48ff1)
+* SQL fix for H2 plugin for dropping a NOT NULL constraint [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e53ac3e6a252fa85e2cc4591487cb641bb23e603)
+* CCGoogleMaps component uses correct transport protocol to talk to Google server [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e1fa64b89651f6dc89db093eff5988277c27e373)
+* [custom prototype entity naming schema](http://jenkins.wocommunity.org/job/Wonder/javadoc/com/webobjects/eoaccess/ERXModel.html) is now usable for Derby and H2 plugins [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/6a08b83108efc44bf6d6489702d234ce82fab01a)
+* better logging in WOTaskd and some documentation in the properties file [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/777b88bc3c05414c615316d601f8d3aa3e7af48f)
+* new framework [ERQuartzScheduler](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/quartzscheduler/foundation/package-summary.html) that can be used to manage threaded background tasks using the [Quartz scheduler](http://www.quartz-scheduler.org/) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/18ecfe88c9c03ba0f02025c0b71e7b69125b0e3c)
+* many of other improvements and many minor code/documentation fixes
+
+**&#187; [see all changes since 5.7.0](https://github.com/projectwonder/wonder/compare/wonder-5.7.0...wonder-5.7.1)**
+
 ## wonder-5.7.0
 
 * you can define which class to use for editing contexts by setting the property *er.extensions.ERXEC.editingContextClassName* [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f3d98b853b048d57dec26b9986b2b8617fe8b5c8)
