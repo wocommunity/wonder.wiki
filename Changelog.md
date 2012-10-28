@@ -45,7 +45,7 @@ This changelog highlights some of the major changes. For the full list of update
 	* javamail from 1.4.2 to 1.4.5
 * EOQualifier.QualifierOperatorContains selector will return the same result as SQL evaluation when used in-memory [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ea23f97a2d18455fba38d496e0ee348aee41b0c0)
 * new component CCGoogleAnalytics [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9bd532752de7220c9cdbf7e4330f1614582da198)
-* new framework ERXiss to work with XML [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/2f13b2aa26886bf29451bae91f66b88b1f7148dd)
+* new framework ERXiss to work with XML based on a [simple XML parsing/building library](https://github.com/mschrag/xiss) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/2f13b2aa26886bf29451bae91f66b88b1f7148dd)
 * new facet filter for D2W [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/03d956df6a7aedafe18bbc35a0a61071311cb040)
 * many of other improvements and many minor code/documentation fixes
 
