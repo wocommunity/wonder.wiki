@@ -1,5 +1,56 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below. 
 
+## wonder-5.8.0
+
+* add property to ERCaptcha to define characters to use for captcha words [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/1d179c8154d1fb2e845a4732c428d4aca2be9670)
+* add property to ERAttachment to define the root path for file attachments [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9083bf229fff11bb450f96acef3ad17f14485d84)
+* utility method `ERXComponentUtilities.appendHtmlAttributes(associations, excludeKeys, response, component)` to add all present associations as HTML attributes except those of excludeKeys [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/3b2d8b3cc7b732a83f6584275c48b82f54bd06b6)
+* fix for saving IPv6 addresses to PostgreSQL [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/b60aa9721a069bb2c9f472aa2b7ce36ceb62dffb)
+* property to log during startup before log4j has been setup has been changed from *ERXApplication.Loader* to *er.extensions.appserver.projectBundleLoading*, to enable that logging you have to set it to *DEBUG* [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c9e9a3a6077090d803a78065bbb32b78fc2684c8)
+* the EGWrapper class from Excel Generator creates a more compatible response [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e15557ad01c8e412b6ef8ecbfb6220ad92efda9d)
+* add HTML5 input component *ERXWOEmailField* [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/704600099dd0437a21d71ee3dd78845962202dbf)
+* component *ERQMRadioList* got a *disabled* binding [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/805fcf95891160d53745af042ecffd6d1ea5a4f5)
+* component *ERQMInputTel* creates a link on the iPhone to make the telephone number "touchable" [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/1375d7ac39b244d4e9531f7f33a16f6c259135ba)
+* component *ERQMInputMail* creates a link beginning with *mailto:* [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/465433b7861adeca5c3c4de2dc0e174ec8df5b41)
+* JSONP support added for ERRest. Set the property `ERXRest.allowJSONP=true` to enable it [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9b6140e1ca7816a2d48544df9dd828eb1b762c84)
+* new D2W component *ERDDisplayHint* to display hint text [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d5af184a4b088930958201eead456a60023d2433)
+* component *ERD2WDisplayURL* now only generates a link if there is a non null href [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/0d4f2a9cc866fac1a94bf38635d62c3b03e0b878)
+* fix `ERXPropertyListSerialization.jsonStringFromPropertyList()` to produce correct unicode characters [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9ae447a48495c8a50ad66e41815874e78ca8837a)
+* added utility method `ERXEOAccessUtilities.isUniqueFailure()` to check if an exception was a DB unique failure [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/e33b0819d466c067f7a8910d0bf05222507fee86) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/0d672dd88e64ecf822e549b7aca008a44d4910d1)
+* added some utility classes to get data from a remote URL [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/5336768007971d093934c29c51ccdf64329b6c20)
+* added class *ERXAccessPermission* and interface *IERXAccessPermissionInterface* to make access permission handling with D2W easier [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c1d9b3df4697dd4ef9f52230a8bec3b8ece3e6bd) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ace1ae91c78182bade7aa3d96d62eb2dec94b434)
+* new framework *ERFirebug* that adds [Firebug Lite](http://getfirebug.com/firebuglite) to your pages if you drop in *&lt;wo:ERFirebug /&gt;* [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/0253e03fb581dab463b0de2dfd9a90275e4e69f5)
+* fix for `ERXComponentUtilities.templateUrl()` to work with bundle-less builds [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/efb28f254ca4aa0582f5ce4d8e8823b7bb16b3b8)
+* the H2 adaptor now supports CLOB columns [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/68e9de2f68f5ccaf5b4134428998af70537dd6dc)
+* wotaskd now has REST routes [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/f5c4bc73c449a5343afcbbd318ac330a20098213) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/21206125336dd6f579bd064ab99adf2a30872069) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/fe5447b895cb7e26bad2d5f401a204e704ff5064)
+[(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/41d322fc4123251680bce76685d2f41d3b5fcdfe)
+* utility method to check if a certain framework is present and has already been initialized: `ERXFrameworkPrincipal.hasFrameworkInstalled(frameworkName)` [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/fa3babc3f088dfcd061c7bda94e51df95ba2dd30)
+* add x-requested-with in requests for the JSONRPCClient [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/2e58ed117f4849a6a6d6e005d01c2ca50c046ecc)
+* add variant of `ERXEOAccessUtilities.createAggregateAttribute()` that supports distinct [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/175278c3c272208d643b057c3bea4a34b0c0e57d)
+* added TextSearchDemo example from WOWODC 2010 [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/6276b4f168c990ebca4c95f68b36fe494e476eb6)
+* *ERXAndQualifier* and *ERXOrQualifier* now have a varargs constructor [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/db907cc820a9131503eef101287273d971d5e944)
+* when registering your REST routes at startup you will now get an error if you have a duplicate URL pattern [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/54ae9ed2e31b9f40120e81984e8b2ba5c7e8adca)
+* fix bug in `ERXSQLHelper.rowCountForFetchSpecification()` when entity has a derived attribute that contains the string "from" [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/dd370d81d65c38273035e8bd8a32fde5714dc0ea)
+* fix bug in PostgreSQL, FrontBase and DB2 adaptor when you have an expression with more than 9 joins [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/520096249d63629a6c147da8869cd5f175454a78) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/956af748b8659638526f93db7bda971d5e692156)
+* updated some libraries:
+	* jUnit from 4.8 to 4.10
+	* slf4j from 1.6.5 to 1.6.6
+	* log4j from 1.2.16 to 1.2.17
+	* commons-cli from 1.1 to 1.2
+	* commons-io from 1.4 to 2.2
+	* [Apache HttpClient](http://hc.apache.org/httpcomponents-client-ga/index.html) from 4.1.3 to v4.2.1
+	* joda-time from 1.6.2 to 2.1
+	* H2 from 1.3.167 to 1.3.168
+	* javassist from 3.11 to 3.16.1
+	* javamail from 1.4.2 to 1.4.5
+* EOQualifier.QualifierOperatorContains selector will return the same result as SQL evaluation when used in-memory [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/ea23f97a2d18455fba38d496e0ee348aee41b0c0)
+* new component CCGoogleAnalytics [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9bd532752de7220c9cdbf7e4330f1614582da198)
+* new framework ERXiss to work with XML [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/2f13b2aa26886bf29451bae91f66b88b1f7148dd)
+* new facet filter for D2W [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/03d956df6a7aedafe18bbc35a0a61071311cb040)
+* many of other improvements and many minor code/documentation fixes
+
+**&#187; [see all changes since 5.7.1](https://github.com/projectwonder/wonder/compare/wonder-5.7.1...wonder-5.8.0)**
+
 ## wonder-5.7.1
 
 * ERXFetchSpecification lets you set a [fetch range](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/eof/ERXFetchSpecification.html#setFetchRange(com.webobjects.foundation.NSRange\)) which is currently supported by the MySQL plugin [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d4cae2f9ef81a65850923c07316da7d58095a7ee)
