@@ -1,5 +1,23 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below. 
 
+## wonder-5.8.1
+
+* add support to qualify/sort EOs by hidden PK attribute in-memory [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9b68bfaa06d3aff4ff4b94c6d9ec444f31044e50)
+* the H2 adaptor uses native sequences for PK creation instead of the EO_PK_TABLE, if you have already PK sequences that don't follow WO naming schema the adaptor will detect and use them instead of creating new ones (until H2 supports sequence renaming) [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d6ea5b0d87748d77f2f6a3cb014116bcb5b56f54)
+* ERXD2WList now propagates validation exceptions to its parent component [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/6fd2c043d90e0694de089e19182c49b5d54c0a79)
+* AjaxBusySpinner was updated to [spin.js](http://fgnass.github.com/spin.js/) v1.2.6 and got an API file [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/c335dc009234852c0831be2f3d8f1a7419600a17)
+* a new example application for ERXPartials [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/6337f10b3b62ea0d13e08e8a50480c6aa72659b6) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/944a9c7d659d5589a8d84d1f65d7a46c0e561698)
+* assuming encoding of UTF-16BE for localization files in ERXLocalizationEditor (use property `er.extensions.ERXLocalizationEditor.endoding` to change it) and UTF-8 for files in ERXFileUtilities [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/38bc1e9a51b2a0e07f55d36f66bdad262e6c59da), [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/dd490f358163033ed70958eeaa36a0a7cacb64d6), [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/a0b1fba84cf44a0f0597b656ec34072ba1581c82) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/4f9d824a952b5813141e2759531d0fb1d88ae68e)
+* add a convenience method to get the current browser object from within a component via `browser()` [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/932549273899ad99019d4f381b0ed21555a5d981)
+* ERXWOBrowser got an API file [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/fbc299e9a2b0f5e3caf5bd8183389bc530b01ca5)
+* ERAttachment comes with a new HTML5 multi-file drag and drop upload component [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/97cedc864d5026bb0849738630a5714136a0ddaa)
+* the generic ant build file will assume UTF-8 encoded files during compilation [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/60592caf5513c90176882146ce1ea8f864427159)
+* close streams after usage in various methods [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/bca5d721650c42c35fed8a563ad07e14cce87fc6) and [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/7a519d84343e45a0d888c55ae32d92fb88e01417)
+* ERXRadioButtonMatrix now has a *disabled* binding [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/8dbb94aad1ff8470bf1dc7b9514c8a4a31cf217f)
+* ERXMultiKey now returns a copy of its keys when you call `keys()` but you can call `keysNoCopy()` if you really want/need the old behavior [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/d7e3052a96fee1443f00fc09901d7bd57f20d27d)
+
+**&#187; [see all changes since 5.8.0](https://github.com/projectwonder/wonder/compare/wonder-5.8.0...wonder-5.8.1)**
+
 ## wonder-5.8.0
 
 * add property to ERCaptcha to define characters to use for captcha words [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/1d179c8154d1fb2e845a4732c428d4aca2be9670)
