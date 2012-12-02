@@ -3,19 +3,22 @@ This changelog highlights some of the major changes. For the full list of update
 ## wonder-5.8.2
 
 * Ajax framework is more HTML5 compliant
-* Update metadata extractor to 2.6.2 
+* Update metadata extractor to 2.6.2 in ERAttachment
 * Cleanup of ERXStyleSheet
-* Starting new DirectToWeb framework, ERMootoolsDirectToWeb, based on ERModernDirectToWeb that will use MooTools in place of the Prototype Framework. 
+* Starting new DirectToWeb framework, ERMootoolsDirectToWeb, based on ERModernDirectToWeb that will use MooTools in place of the Prototype Framework
 * Small fixes on ERXPartials
 * Changes ERXPartialsExampleApp to use H2 out of the box
-* Make sure to preserve the session when resetting caches
+* Make sure to preserve the session when resetting caches in ERD2WSwitchComponent
 * Adapt ERXTask for usage with Callable
-* Replace deprecated interfaces
+* Replace deprecated interfaces in ERXFutureTask
 * Add required libraries to build ERAttachment with Maven 
 * Some cleanup and code copy in concurrency classes
+* Adding a listener to the method that times all SQL expressions.
 * Tidies up Javadocs
 * Various little changes
- 
+
+**&#187; [see all changes since 5.8.1](https://github.com/projectwonder/wonder/compare/wonder-5.8.1%E2%80%A6wonder-5.8.2)** 
+
 ## wonder-5.8.1
 
 * add support to qualify/sort EOs by hidden PK attribute in-memory [(see&nbsp;commit)](https://github.com/projectwonder/wonder/commit/9b68bfaa06d3aff4ff4b94c6d9ec444f31044e50)
