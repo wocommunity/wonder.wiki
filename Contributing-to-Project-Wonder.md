@@ -68,27 +68,25 @@ It is not always easy to find things. Ask the mailing list if you have questions
 
 ### Coding style
 
-* If you add new components into ERExtensions, please put your bindings into the WOD file. For other non-core frameworks and examples, you can use WOOgnl bindings.
+* **If you add new components into ERExtensions, please put your bindings into the WOD file**. For other non-core frameworks and examples, you can use WOOgnl bindings.
 
-* If you are adding new code to Wonder, please use of the above prefix for your additions. If you don't know which one to use, go with "ER".
+* **If you are adding new code to Wonder, please use of the above prefix for your additions**. If you don't know which one to use, go with "ER".
 
-* You need to add a .gitignore file in the project so that the content of build/ and bin/ is not committed in Git (if you use eGit in Eclipse, right click on the build folder and select Team -> Ignore).
+* **You need to add a .gitignore file in the project** so that the content of build/ and bin/ is not committed in Git (if you use eGit in Eclipse, right click on the build folder and select Team -> Ignore).
 
-* When adding a new project to Wonder, you need to add it to the Ant build files, in Build/build/build.xml (check the existing targets for examples). After you done that, build Wonder (ant examples) and check if your new app have been built like the other examples.
+* **When adding a new project to Wonder, you need to add it to the Ant build files**, in Build/build/build.xml (check the existing targets for examples). After you done that, build Wonder (ant examples) and check if your new app have been built like the other examples.
 
-* If your example is using a database, it should be set to H2 by default, so that people don't need something else to run it.
+* **If your example is using a database, it should be set to H2 by default**, so that people don't need something else to run it.
 
 ### Some ground commit rules
 
-* Before EVERY commit, please make a diff and check if it's reasonable and then take care what you commit with which message.
+* **DO small commits** so that it can be easier to revert one of the commits if something went wrong in one of your changes.
 
-* Do NOT commit reformatted code, at the very least, do it in two steps, one for the reformat, one for the actual changes so one can see what is going on.
+* Your contributions **MUST be done in the integration branch**, the reason being that we can check if it works with other changes, and won't break the stable (master) branch.
 
-* DO NOT commit changes in the d2wmodels when saved with RuleEditor. This should be obvious from the previous rule, but it's VITAL that these files are committed with one and one tool only.
+* **Do NOT commit reformatted code**, at the very least, do it in two steps, one for the reformat, one for the actual changes so one can see what is going on.
 
-* You can do pretty much what you like in your own projects, but take EXTREME care in Frameworks/Core.
+* **DO NOT commit changes in the d2wmodels** when saved with RuleEditor. This should be obvious from the previous rule, but it's VITAL that these files are committed with one and one tool only.
 
-
-
-
+* You can do pretty much what you like in your own projects, but take **EXTREME** care in Frameworks/Core.
 
