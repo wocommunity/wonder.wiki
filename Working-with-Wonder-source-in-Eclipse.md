@@ -8,14 +8,20 @@ Wonder source tree is checked out from source control: [[Getting the Wonder Sour
 
 ### Importing Wonder Projects into Eclipse
 
-1. Right-click in WO Explorer and select "Import..." from the context menu.
+* Right-click in WO Explorer and select "Import..." from the context menu.
 
 ![Import menu](http://wiki.wocommunity.org/download/attachments/1835049/Screenshot1.png?version=1&modificationDate=1301227209000)
 
-2. Select "Existing Projects into Workspace" as the import source.
+* Select "Existing Projects into Workspace" as the import source.
 
 ![Import window](http://wiki.wocommunity.org/download/attachments/1835049/Screenshot2.png?version=1&modificationDate=1301227408000)
 
-3. Click "Browse..." to select the root directory containing the projects.
+* Click "Browse..." to select the root directory containing the projects.
 
 ![Browse Window](http://wiki.wocommunity.org/download/attachments/1835049/Screenshot3.png?version=1&modificationDate=1301227408000)
+
+* To import framework projects, for example, navigate to and select ".../Wonder/Frameworks" and click "Choose".
+
+![Browse Window](http://wiki.wocommunity.org/download/attachments/1835049/Screenshot4.png?version=1&modificationDate=1301227408000)
+
+* 
