@@ -1,1 +1,1 @@
-Please see our [[Confluence wiki|http://wiki.wocommunity.org/display/documentation/Working+with+Wonder+source+in+Eclipse] to learn how to work with the source code in Eclipse.
+Please see our [[Confluence wiki|http://wiki.wocommunity.org/display/documentation/Working+with+Wonder+source+in+Eclipse]] to learn how to work with the source code in Eclipse.
