@@ -4,7 +4,7 @@ There are many ways for anyone to help develop Project Wonder. It would be helpf
 
 Project Wonder is a large set of frameworks and example applications and utility applications. Contributors should keep all of this in mind as they make changes.
 
-Please see [this tutorial|http://wiki.wocommunity.org/display/documentation/Working+with+Wonder+source+in+Eclipse]] on importing the Project Wonder sources into your Eclipse environment.
+Please see [[this tutorial|http://wiki.wocommunity.org/display/documentation/Working+with+Wonder+source+in+Eclipse]] on importing the Project Wonder sources into your Eclipse environment.
 
 There are dependencies between the frameworks that make up Project Wonder that must be kept in mind while changes are being made.
 
