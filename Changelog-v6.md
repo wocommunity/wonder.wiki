@@ -1,0 +1,56 @@
+This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below.
+
+## wonder-6.0.0
+
+ * moved old/deprecated Eclipse projects to /Archives (You will probably need to reimport projects into Eclipse due to changed project paths!)
+	* AjaxLook
+	* AjaxLookExample
+	* DevStudio
+	* DocsByExample
+	* DRGroupingTest
+	* DynaReporter
+	* ERCaching
+	* ERDirectToRest
+	* ERDivaliteExample
+	* ERDivaliteLook
+	* ERDivaLook
+	* ERDivaLookExample
+	* ERIUI
+	* ERIUIExample
+	* EROpenID
+	* EROpenIDExample
+	* ERWorkerChannel
+	* JavaRESTAdaptor
+	* JavaRESTAdaptorExample
+	* RestExample
+	* Validity
+	* ValidityExample
+	* ValidityModeler
+	* YUI
+	* YUIExample
+ * Neo4JAdaptor has been refactored/updated and prototypes added ([#340](/projectwonder/wonder/pull/340), [#343](/projectwonder/wonder/pull/343))
+ * JasperReport has been updated to v4.7.0 ([#309](/projectwonder/wonder/pull/309))
+ * ERXStringUtilities.distance() has been deprecated in favor of ERXStringUtilities.levenshteinDistance() which has a better name and returns _int_ instead of _double_ ([#312](/projectwonder/wonder/pull/312), [#314](/projectwonder/wonder/pull/314))
+ * ERAttachment was missing an icon for video/mp4 ([97fb57b](/projectwonder/wonder/commit/97fb57b7e19d776d0a8e0297b0b3258f83d6f954))
+ * using ERXResponse and ERXHttpStatusCodes instead of WOResponse and simple integers ([e9302a0](/projectwonder/wonder/commit/e9302a01309dd657fe251d8823da79b76685289f))
+ * switched from NSTimestampFormatter to SimpleDateFormatter in PostgresqlExpression ([baa7229](/projectwonder/wonder/commit/baa7229b2ad9788887e32c3b7c6d3367f65010b2), [889e454](/projectwonder/wonder/commit/889e454532f7ae5fb9ba424c04f3b87d48a57998), [6eb39a6](/projectwonder/wonder/commit/6eb39a6082e6986a94f7af93f25c9a5f2016cdda))
+ * localize noSelectionString in ERXBooleanSelector ([#321](/projectwonder/wonder/pull/321))
+ * added MTAjaxAutoCompleteTestPage to MooToolsExample ([#322](/projectwonder/wonder/pull/322))
+ * ERXAdaptorOperationWrapper now uses a ReentrantLock instead of the deprecated NSRecursiveLock ([d9b2502](/projectwonder/wonder/commit/d9b25027df56c50a18889028833894db2a7b5ac8))
+ * several fixes and improvements to ERXStatisticsStore where you can set a custom IERXEOExecutionListener ([1758a8b](/projectwonder/wonder/commit/1758a8b30d2ee67cade23520fe6b4d198cb1bee4), [7edd825](/projectwonder/wonder/commit/7edd825baaa6cfa62ae2d3832c0874ee7408f50b), [496d108](/projectwonder/wonder/commit/496d1080c1afbf2efa7aa1fa804752f6f8ee7fd9), [5917b0f](/projectwonder/wonder/commit/5917b0f7e5cb0b1da78f90d3713b19ce82f6c217), [8326f88](/projectwonder/wonder/commit/8326f88d8350e0c515fb2c0ce32139093778398f), [fab851e](/projectwonder/wonder/commit/fab851ebd497b739685d8aa97f1ffe828cddd4df))
+ * new class ERXShutdownHook to use for cleanup tasks during application shutdown ([#329](/projectwonder/wonder/pull/329))
+ * fixed bug in ERXSequence.DatabaseSequence ([#330](/projectwonder/wonder/pull/330), [ddf1ae9](/projectwonder/wonder/commit/ddf1ae9480683a307bfcd2f32ca23ea430f4505b))
+ * fixed bug in ERXBatchingDisplayGroup.rowCount when used with an object array ([#332](/projectwonder/wonder/pull/332), [1e318ba](/projectwonder/wonder/commit/1e318bafa861fad8cc39d1d94bfe27f8d1d416e2))
+ * optimization of ERXEOAccessUtilities.batchFetchRelationship ([0172f97](/projectwonder/wonder/commit/0172f970fd2f4fb889029a59e83d5ec35bdca7ba))
+ * drop support of WO 5.3.3 and previous ([#336](/projectwonder/wonder/pull/336), [40bc9da](/projectwonder/wonder/commit/40bc9da1cbd57b67e0f52477643025ca74a85728), [65205bb](/projectwonder/wonder/commit/65205bbb6d02c644b2bdeaf1a5062900818ed691))
+ * adding startup scripts for JavaMonitor and wotaskd on RedHat/CentOS/Fedora and Ubuntu ([#337](/projectwonder/wonder/pull/337))
+ * ERXProperties.versionStringForApplication and ERXProperties.versionStringForFrameworkNamed returned wrong version ([6776b2b](/projectwonder/wonder/commit/6776b2b4e8918d5e35fcb5ad618f13411fcec886))
+ * preserve query string in generated long response URLs if present ([91318cc](/projectwonder/wonder/commit/91318ccc328069f1c3682080c906ba877ff097d5))
+ * ERXRandomGUID now uses log4j for loggin ([326fee1](/projectwonder/wonder/commit/326fee11937ec386a73e83b7359c6b4a7d1ac291))
+ * added support for joda LocalDateTime class in ERRest ([477a9e0](/projectwonder/wonder/commit/477a9e02a112fc273660835be25b57bb552878dd))
+ * new tool for running WO Apps under Windows ([#345](/projectwonder/wonder/pull/345))
+ * updates to jQueryMobile ([#346](/projectwonder/wonder/pull/346))
+ * ERXPartialBaseModel, ERXPartialsExampleModel and ERXPartialsExampleApp are now built by ant ([a2f3acb](/projectwonder/wonder/commit/a2f3acb4e1c06b4746c57c773f278893b639bdad))
+ * many of other improvements and many minor code/documentation fixes
+
+**&#187; [see all changes since 5.8.2](https://github.com/projectwonder/wonder/compare/wonder-5.8.2...wonder-6.0.0)**
