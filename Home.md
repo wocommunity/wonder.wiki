@@ -18,7 +18,7 @@ The current version will be found on the integration branch after the Wonder 6 r
 
 ### Wonder 6
 
-Wonder 6 is compatible with WebObjects 5.4.3 _only_ and needs Java 1.5 or newer. This release drops WO 5.3.3 support so be sure to use the Wonder_5.0.0_Legacy branch!
+Wonder 6 is compatible with WebObjects 5.4.3 _only_ and needs Java 1.5 or newer. (For WebObjects 5.3.3 support choose the Wonder 5 Legacy version)
 
 The current version is [6.0.0](/projectwonder/wonder/tree/wonder-6.0.0) (9 January 2013).<br>
 The API documentation can be found at http://jenkins.wocommunity.org/job/Wonder/javadoc.<br>
@@ -31,5 +31,14 @@ Want to know what changed recently in Wonder 6? Have a look at the [changelog](.
 Wonder 5 is compatible with WebObjects 5.3.3 and WebObjects 5.4.3 and needs Java 1.5 or newer.
 
 The current version is [5.8.2](/projectwonder/wonder/tree/wonder-5.8.2) (2 December 2012).<br>
-The API documentation can be found at http://jenkins.wocommunity.org/job/Wonder/javadoc.<br>
-Want to know what changed recently in Wonder 5? Have a look at the [changelog](./wiki/Changelog-v5).
+The corresponding Git branch is [wonder_5](/projectwonder/wonder/tree/wonder_5).<br>
+Want to know what changed in Wonder 5? Have a look at the [changelog](./wiki/Changelog-v5).
+
+***
+
+### Wonder 5 Legacy
+
+Wonder 5 Legacy is compatible with WebObjects 5.3.3 _only_. You should consider upgrading to Wonder 6 and WebObjects 5.4.3.
+
+The corresponding Git branch is [Wonder_5_0_0_Legacy](/projectwonder/wonder/tree/Wonder_5_0_0_Legacy).<br>
+The API documentation can be found at http://jenkins.wocommunity.org/job/WonderLegacy/javadoc.
