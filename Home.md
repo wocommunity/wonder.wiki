@@ -20,7 +20,7 @@ The current version will be found on the integration branch after the Wonder 6 r
 
 Wonder 6 is compatible with WebObjects 5.4.3 _only_ and needs Java 1.5 or newer. (For WebObjects 5.3.3 support choose the Wonder 5 Legacy version)
 
-The current version is [6.0.0](/projectwonder/wonder/tree/wonder-6.0.0) (9 January 2013).<br>
+The current version is [6.0.1](/projectwonder/wonder/tree/wonder-6.0.1) (29 January 2013).<br>
 The API documentation can be found at http://jenkins.wocommunity.org/job/Wonder/javadoc.<br>
 Want to know what changed recently in Wonder 6? Have a look at the [changelog](./wiki/Changelog-v6).
 
