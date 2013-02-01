@@ -1,5 +1,22 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below.
 
+## wonder-6.0.1
+
+ * in certain situations when working with nested editing context the snapshots were disappearing ([#342](/projectwonder/wonder/pull/342))
+ * fix load order of specialized property files like Properties.database, Properties.multilanguage, … ([#333](/projectwonder/wonder/pull/333)), [wiki page](http://wiki.wocommunity.org/display/documentation/Project+Wonder+Properties+Files)
+ * ERXOptionalForm was missing binding _fragmentIdentifier_ ([#351](/projectwonder/wonder/pull/351))
+ * fixed resources.include.patternset for components ([#354](/projectwonder/wonder/pull/354))
+ * introduced command line tools for easy building of Wonder ([d930bf9](/projectwonder/wonder/commit/d930bf9082315a5bb610f4021ed3216a894c9120))
+ * image resources of Wonder have been optimized to take less disk space ([#357](/projectwonder/wonder/pull/357))
+ * some jQueryMobile components got _id_ bindings ([#359](/projectwonder/wonder/pull/359))
+ * UI mode of ERD2WCustomQueryBoolean is now configurable ([#319](/projectwonder/wonder/pull/319))
+ * ERAttachmentFlexibleEditor and ERAttachmentLink got a _viewTarget_ resp. _target_ binding if you want to display the result in another window ([#362](/projectwonder/wonder/pull/362))
+ * S3 host for ERAttachment can now be configured by property _er.attachment.s3.host_ ([#365](/projectwonder/wonder/pull/365))
+ * the Apache adaptor now supports Apache 2.4 ([#367](/projectwonder/wonder/pull/367))
+ * many of other improvements and many minor code/documentation fixes (really many ;-)
+
+**&#187; [see all changes since 6.0.0](https://github.com/projectwonder/wonder/compare/wonder-6.0.0...wonder-6.0.1)**
+
 ## wonder-6.0.0
 
  * moved old/deprecated Eclipse projects to /Archives (You will probably need to reimport projects into Eclipse due to changed project paths!)
