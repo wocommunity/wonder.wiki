@@ -1,5 +1,9 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below.
 
+## wonder-6.0.2
+
+**&#187; [see all changes since 6.0.1](https://github.com/projectwonder/wonder/compare/wonder-6.0.1...wonder-6.0.2)**
+
 ## wonder-6.0.1
 
  * in certain situations when working with nested editing context the snapshots were disappearing ([#342](/projectwonder/wonder/pull/342))
