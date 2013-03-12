@@ -24,12 +24,15 @@ Commits from integration to master are integrated each two weeks. We merge commi
 
 To Wonder committers: you need to do the following:
 
-* Create a new branch for the release candidate: git checkout master; git checkout -b rc-wonder-5.x.x
+* Create a new branch for the release candidate: git checkout master; git checkout -b rc-wonder-6.x.x
 * Check the Git history of the integration branch and note the last commit that is 30 days old (remember to check if a fix to that commit have been done days after!)
 * Do a merge with the commit id of the previous step: git merge -s recursive -Xpatience -Xtheirs XXXXXX
-* Push the release candidate to GitHub: git push origin rc-wonder-5.x.x
+* Push the release candidate to GitHub: git push origin rc-wonder-6.x.x
 
-A week after the release candidate branch have been done, you need to merge the RC into master. You also need to tag the merge with a "wonder-5.x.x" tag (don't forget to push the tag to GitHub).
+A week after the release candidate branch have been done, you need to merge the RC into master. You also need to tag the merge with a "wonder-6.x.x" tag:
+
+* git tag -a wonder-6.x.x
+* git push --tags
 
 ### WebObjects Version Differences
 
@@ -89,4 +92,3 @@ It is not always easy to find things. Ask the mailing list if you have questions
 * **DO NOT commit changes in the d2wmodels** when saved with RuleEditor. This should be obvious from the previous rule, but it's VITAL that these files are committed with one and one tool only.
 
 * You can do pretty much what you like in your own projects, but take **EXTREME** care in Frameworks/Core.
-
