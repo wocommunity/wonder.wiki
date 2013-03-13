@@ -2,6 +2,22 @@ This changelog highlights some of the major changes. For the full list of update
 
 ## wonder-6.0.2
 
+ * partial fix for EOF snapshot problems when using nested editing contexts ([#342](/projectwonder/wonder/pull/342))
+ * added prototypes for EONeo4J ([#370](/projectwonder/wonder/pull/370))
+ * new component AjaxHoverable for tooltips ([#373](/projectwonder/wonder/pull/373))
+ * new helper methods ERXStringUtilities.isBlank() and its counter part ERXStringUtilities.isNotBlank() ([#377](/projectwonder/wonder/pull/377))
+ * updated ajaxupload.js for better Firefox compatibility ([#380](/projectwonder/wonder/pull/380))
+ * some fixes and missing bindings for different components ([#374](/projectwonder/wonder/pull/374)) and ([#379](/projectwonder/wonder/pull/379))
+ * new ERXCopyable interface and default implementation for EO copying ([#383](/projectwonder/wonder/pull/383)), [Javadoc](http://jenkins.wocommunity.org/job/Wonder/javadoc/er/extensions/eof/ERXCopyable.html)
+ * improvements for WOStart on Windows ([#384](/projectwonder/wonder/pull/384))
+ * ExcelGenerator now supports boolean cells ([173dace](/projectwonder/wonder/commit/173dacee7ee290e36a5d0cbae08797009d7edd05))
+ * ERXFetchSpecifications fetch range is now supported by H2 and PostgreSQL ([#385](/projectwonder/wonder/pull/385))
+ * some fixes for ERXEmailValidator ([ecfa4cf](/projectwonder/wonder/commit/ecfa4cf634605a7956bb0b7c94055f8c9e3001f0)), ([0eec660](/projectwonder/wonder/commit/0eec6607d1f55ad74a97fa0c6875c2790599e6d7)), ([d5f1a64](/projectwonder/wonder/commit/d5f1a64dcc454734a59d5e8a1b30cb388ab1f5b8))
+ * helper methods to get class attributes and relationships from an entity ([3d6b237](/projectwonder/wonder/commit/3d6b23764bd0bb331ea9badcf024d8ea1f62477e))
+ * make migrations work on data sources via JNDI ([b96cd1b](/projectwonder/wonder/commit/b96cd1b784995fa703207ea6cf6fb5fbb65d9610))
+ * some fixes for URL creation in ERXRequest and ERXWOContext ([e8bbb56](/projectwonder/wonder/commit/e8bbb569f6a76002268e58f8605387d61de662bf)), ([40df909](/projectwonder/wonder/commit/40df909b9616c8213428390e005e91dea0d021cc)), ([df68d02](/projectwonder/wonder/commit/df68d02726429e2a94737a85e209eec9c98bf0c4))
+ * other improvements and minor code/documentation fixes
+
 **&#187; [see all changes since 6.0.1](https://github.com/projectwonder/wonder/compare/wonder-6.0.1...wonder-6.0.2)**
 
 ## wonder-6.0.1
