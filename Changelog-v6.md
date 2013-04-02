@@ -2,11 +2,11 @@ This changelog highlights some of the major changes. For the full list of update
 
 ## wonder-6.0.4
 
-**&#187; [see all changes since 6.0.1](https://github.com/projectwonder/wonder/compare/wonder-6.0.3...wonder-6.0.4)**
+**&#187; [see all changes since 6.0.3](https://github.com/projectwonder/wonder/compare/wonder-6.0.3...wonder-6.0.4)**
 
 ## wonder-6.0.3
 
-**&#187; [see all changes since 6.0.1](https://github.com/projectwonder/wonder/compare/wonder-6.0.2...wonder-6.0.3)**
+**&#187; [see all changes since 6.0.2](https://github.com/projectwonder/wonder/compare/wonder-6.0.2...wonder-6.0.3)**
 
 ## wonder-6.0.2
 
