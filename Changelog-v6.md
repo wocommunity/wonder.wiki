@@ -6,6 +6,8 @@ This changelog highlights some of the major changes. For the full list of update
 
 ## wonder-6.0.3
 
+ * prevent a NPE in ERXGenericRecord.handleQueryWithUnboundKey() ([f0e2baa](/projectwonder/wonder/commit/f0e2baa3751ec07c8d90f11d9f4e57717b79e5d3))
+
 **&#187; [see all changes since 6.0.2](https://github.com/projectwonder/wonder/compare/wonder-6.0.2...wonder-6.0.3)**
 
 ## wonder-6.0.2
