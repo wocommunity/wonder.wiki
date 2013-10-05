@@ -12,8 +12,6 @@ There are different versions of Wonder represented as Git tags or branches you c
 
 Wonder 7 will be compatible with WebObjects 5.4.3 and needs Java 1.6 or newer (may be changed until release). This release is scheduled for summer 2013 and will be focused on removal of deprecated classes, methods and components. Before updating to Wonder 7 you should check your code for deprecation warnings. Additionally a migration guide will be published for necessary code changes.
 
-The current version will be found on the integration branch after the Wonder 6 release.
-
 ***
 
 ### Wonder 6
