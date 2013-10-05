@@ -12,28 +12,6 @@ There are dependencies between the frameworks that make up Project Wonder that m
 
 We have done a webcast about how to contribute to Project Wonder by using Git, you can get the recording [[here|http://www.wocommunity.org/podcasts/ContributingToProjectWonder.mov]].
 
-### The "integration" branch
-
-Starting February 17th 2011, we added a new "integration" branch in Project Wonder. This branch will include contributions from the community that will be added later in the "master" branch. Major changes, like new frameworks or big updates to existing code, will be added to this branch so that everyone can try it out and give feedback. After a couple of weeks, if nobody reports problems with changes in "integration", the changes will be pushed to "master".
-
-Like the master branch, the integration branch is also build with Jenkins, you can find the artifacts on [[http://jenkins.wocommunity.org]].
-
-### Merging from integration to master
-
-Commits from integration to master are integrated each two weeks. We merge commits that are more than 30 days old from the integration branch. The merge is done in a release candidate branch, so that people can try the release candidate before we merge this branch into master.
-
-To Wonder committers: you need to do the following:
-
-* Create a new branch for the release candidate: git checkout master; git checkout -b rc-wonder-6.x.x
-* Check the Git history of the integration branch and note the last commit that is 30 days old (remember to check if a fix to that commit have been done days after!)
-* Do a merge with the commit id of the previous step: git merge -s recursive -Xpatience -Xtheirs XXXXXX
-* Push the release candidate to GitHub: git push origin rc-wonder-6.x.x
-
-A week after the release candidate branch have been done, you need to merge the RC into master. You also need to tag the merge with a "wonder-6.x.x" tag:
-
-* git tag -a wonder-6.x.x
-* git push --tags
-
 ### WebObjects Version Differences
 
 Since the move of Project Wonder to GitHub, the main branch (_master_) is for WebObjects 5.4. If you use WebObjects 5.3, you have to use the _Wonder_5_0_0_Legacy_ branch.
