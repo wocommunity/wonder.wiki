@@ -1,4 +1,5 @@
 This changelog highlights some of the major changes. For the full list of updates have a look at the commit logs or use the compare link of a specific Wonder version below.
+For newer versions than 6.0.4 head over to the [releases page](https://github.com/wocommunity/wonder/releases) to get the respective change log.
 
 ## wonder-6.0.4
 
