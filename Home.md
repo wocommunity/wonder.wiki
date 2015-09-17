@@ -18,7 +18,7 @@ Wonder 7 will be compatible with WebObjects 5.4.3 and needs Java 8. This release
 
 Wonder 6 is compatible with WebObjects 5.4.3 _only_ and needs Java 1.5 or newer. (For WebObjects 5.3.3 support choose the Wonder 5 Legacy version)
 
-The current version is [6.1.3](/projectwonder/wonder/tree/wonder-6.1.3) (23 April 2015).<br>
+The current version is [6.1.4](/projectwonder/wonder/tree/wonder-6.1.4) (15 September 2015).<br>
 The API documentation can be found at http://jenkins.wocommunity.org/job/Wonder/javadoc.<br>
 Want to know what changed recently in Wonder 6? Have a look at the [release page](https://github.com/wocommunity/wonder/releases) or [changelog for older releases](./Changelog-v6).
 
