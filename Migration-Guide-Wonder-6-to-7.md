@@ -14,4 +14,4 @@ tbd.
 
 ### Additional Notes
 
-None yet.
+* The ERCMail classes are moving from er.corebusinesslogic to the er.ercmail package.
