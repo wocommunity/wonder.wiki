@@ -125,7 +125,7 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 | ERXUtilities.allSubEntitiesForEntity(EOEntity, boolean) | ERXEOAccessUtilities.allSubEntitiesForEntity(EOEntity, boolean) |
 | ERXUtilities.rootParentEntityForEntity(EOEntity) | ERXEOAccessUtilities.rootEntityForEntity(EOEntity) |
 | ERXUtilities.gregorianDateFormatterForJavaDate() | ERXTimestampUtilities#gregorianDateFormatterForJavaDate() |
-| ERXUtilities.setFromArray(NSArray) | ERXArrayUtilities.setFromArray(NSArray) |
+| ERXUtilities.setFromArray(NSArray) | ERXSetUtilities.setFromArray(NSArray) |
 | ERXUtilities.sortSelectorWithKey(String) | ERXArrayUtilities.sortSelectorWithKey(String) |
 | ERXValueUtilities.booleanValueForBindingOnComponentWithDefault(String, WOComponent, boolean) | ERXComponentUtilities.booleanValueForBinding(WOComponent, String, boolean) |
 | ERXJDBCUtilities.executeUpdateScriptIgnoringErrors(EOAdaptorChannel, String) | ERXJDBCUtilities.executeUpdateScript(EOAdaptorChannel, String, boolean) |
