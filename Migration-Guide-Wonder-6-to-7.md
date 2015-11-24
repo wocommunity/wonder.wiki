@@ -61,7 +61,7 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 | ERXWOContext.addResourceInHead(WOContext, WOResponse, String, String, String, String, TagMissingBehavior) | ERXResponseRewriter.insertInResponseBeforeTag(WOResponse, WOContext, String, String, String, String, TagMissingBehavior) |
 | ERXWOContext.toSafeElementID(String) | ERXStringUtilities.safeIdentifierName(String) |
 | ERXWOContext._directActionURL(WOContext, String, NSDictionary, boolean) | context._directActionURL(String, NSDictionary, boolean, int, boolean) |
-| ERXWOContext.ajaxActionUrl(WOContext) | context.componentActionURL() |
+| ERXWOContext.ajaxActionUrl(WOContext) | context.componentActionURL(WOApplication.application().ajaxRequestHandlerKey()) |
 | ERXAjaxSession.context() | - |
 | ERXLoremIpsumGenerator.randomSentence() | ERXLoremIpsumGenerator.sentence() |
 | ERXSingleButton.buttonCssClass() | - |
