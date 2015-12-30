@@ -204,3 +204,4 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 ### Additional Notes
 
 * The ERCMail classes are moving from `er.corebusinesslogic` to the `er.ercmail` package.
+* constructors `NSArray((List)null)` and `NSArray((Collection)null)` do not throw NPE anymore and have same behavior as `NSArray((NSArray)null)` now
