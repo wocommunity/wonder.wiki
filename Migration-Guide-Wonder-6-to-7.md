@@ -7,6 +7,9 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 ### Changed Code
 
 * `ERXHttpStatusCodes.STATUS_FORBIDDEN` changed to `ERXHttpStatusCodes.FORBIDDEN`
+* most of logger objects have been converted from log4j to slf4j. See https://wiki.wocommunity.org/display/documentation/Wonder+Logging for more info on logging in Wonder. This implies that:
+  * there is no FATAL level anymore, use ERROR instead
+  * logger objects should all be _private static final_ now. If you used logger objects from parent or different class redeclare them within your class. The log framework caches logger objects so you won't create additional instances that way.
 
 ### Removed Code
 
