@@ -272,3 +272,4 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 * The ERCMail classes are moving from `er.corebusinesslogic` to the `er.ercmail` package.
 * constructors `NSArray((List)null)` and `NSArray((Collection)null)` do not throw NPE anymore and have same behavior as `NSArray((NSArray)null)` now
 * ERXSimpleTemplateParser deprecated delimiter '@' is gone (contrary to the current default delimiter '@@')
+* Some methods of `ERXArrayUtilities` now accept `Collection` instead of `NSArray`. You must recompile any 3rd party libraries that depend on that methods to avoid binary incompatibility issues in runtime.
