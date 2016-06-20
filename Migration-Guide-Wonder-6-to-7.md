@@ -233,6 +233,7 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 | ERXDHTMLComponent | ERDEditHTML |
 | ERXDynamicURL | WODynamicURL |
 | ERXEOToManyQualifier | ERXToManyQualifier |
+| ERXFile | File |
 | ERXPatternLayout | ERXPatternLayout in different package |
 | ERXRecursiveBatchFetching | ERXBatchFetchUtilities |
 | ERXTimestampUtility | ERXTimestampUtilities |
