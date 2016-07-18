@@ -235,6 +235,7 @@ This page describes how you can migrate a Wonder 6 project to the current Wonder
 | ERXEOToManyQualifier | ERXToManyQualifier |
 | ERXFile | File |
 | ERXPatternLayout | ERXPatternLayout in different package |
+| ERXRandomGUID | java.util.UUID |
 | ERXRecursiveBatchFetching | ERXBatchFetchUtilities |
 | ERXTimestampUtility | ERXTimestampUtilities |
 | ERXTolerantSaver | ERXEC |
