@@ -13,7 +13,7 @@ There are different versions of Wonder represented as Git tags or branches you c
 Wonder 7 is compatible with WebObjects 5.4.3 and needs Java 8. Before updating to Wonder 7 you should check your code for deprecation warnings as it is focused on removal of deprecated classes, methods and components. A [migration guide](https://github.com/wocommunity/wonder/wiki/Migration-Guide-Wonder-6-to-7) can be found in this wiki.
 
 The current version is [7.0](/projectwonder/wonder/tree/wonder-7.0) (4 November 2017).<br>
-The API documentation can be found at http://jenkins.wocommunity.org/job/Wonder7/javadoc.
+The API documentation can be found at https://jenkins.wocommunity.org/job/Wonder7/775/javadoc.
 
 ***
 
