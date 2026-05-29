@@ -8,6 +8,10 @@ Want more information on Wonder then head to the project's [official wiki](http:
 
 There are different versions of Wonder represented as Git tags or branches you can choose from. Following is a short description of the most important ones.
 
+### Wonder 8
+
+Wonder 8 is targeted at modern Java. It is built on the wocommunity/womodular project. That project is a JPMS modular merge of Wonder's com.webobjects patches into the original WebObjects 5.4.3 jars. It is built on Github using Java 25 and deployed to maven central. While Wonder is now modular, not all of the modules have a full set of modular dependencies. The good news is the core Wonder jars are fully modular. That means you can build jlink'ed applications and potentially even AoT compiled native images. Some popular frameworks (ERPDFGeneration, and a few others) however still depend on lagging dependencies that may always be automatic modules. While you can build and run them with latest Java, you will not be able to jlink/native image with those modules included in your application.
+
 ### Wonder 7
 
 Wonder 7 is compatible with WebObjects 5.4.3 and needs Java 8. Before updating to Wonder 7 you should check your code for deprecation warnings as it is focused on removal of deprecated classes, methods and components. A [migration guide](https://github.com/wocommunity/wonder/wiki/Migration-Guide-Wonder-6-to-7) can be found in this wiki.
